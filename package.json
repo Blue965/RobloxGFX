@@ -1,0 +1,14 @@
+{
+  "name": "roblox-gfx-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pour générer des GFX / thumbnails Roblox via Claude AI",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  }
+}
