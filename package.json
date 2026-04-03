@@ -9,6 +9,8 @@
   "dependencies": {
     "discord.js": "^14.15.0",
     "dotenv": "^16.4.5",
-    "node-fetch": "^3.3.2"
+    "node-fetch": "^3.3.2",
+    "canvas": "^2.11.2",
+    "gifenc": "^4.0.0"
   }
 }
